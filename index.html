@@ -3,20 +3,75 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi Primera Web - John Alex</title>
+    <title>Portafolio | John Alex</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="tarjeta">
-        <img src="foto.jpg" alt="Foto de John Alex" class="foto-perfil">
-        <h1>¡Hola! Soy John Alex</h1>
-        <p class="subtitulo">Ingeniero de Sistemas | Transformación Digital e IA 🚀</p>
-        <p>Profesional en Ingeniería de Sistemas y técnico en programación de software. Apasionado por construir soluciones desde cero, aportar valor en proyectos de transformación digital y explorar el potencial de la Inteligencia Artificial.</p>
-        
-        <div class="botones">
-            <a href="https://github.com/johnalex26" target="_blank" class="boton">Mi GitHub</a>
-            <a href="mailto:tu-correo@ejemplo.com" class="boton boton-secundario">Contáctame</a>
+
+    <header class="navegacion">
+        <div class="contenedor">
+            <h2 class="logo">John Alex</h2>
+            <nav>
+                <a href="#sobre-mi">Sobre mí</a>
+                <a href="#proyectos">Proyectos</a>
+                <a href="#habilidades">Habilidades</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
         </div>
-    </div>
+    </header>
+
+    <main>
+        <!-- Sección principal (Hero) -->
+        <section id="sobre-mi" class="hero contenedor">
+            <img src="foto.jpg" alt="Foto de John Alex" class="foto-perfil">
+            <h1>¡Hola! Soy John Alex</h1>
+            <p class="subtitulo">Ingeniero de Sistemas | Transformación Digital e IA</p>
+            <p class="descripcion">
+                Profesional en Ingeniería de Sistemas y técnico en programación de software. 
+                Apasionado por construir soluciones desde cero, aportar valor en proyectos de 
+                transformación digital y explorar el potencial de la Inteligencia Artificial.
+            </p>
+            <div class="botones">
+                <a href="https://github.com/johnalex26" target="_blank" class="boton">Ver mi GitHub</a>
+                <a href="mailto:tu-correo@ejemplo.com" class="boton boton-secundario">Contáctame</a>
+            </div>
+        </section>
+
+        <!-- Sección de Proyectos -->
+        <section id="proyectos" class="seccion contenedor">
+            <h2>Mis Proyectos</h2>
+            <div class="grid-proyectos">
+                <article class="tarjeta-proyecto">
+                    <h3>Mi Primera Web (Portafolio)</h3>
+                    <p>Sitio web personal responsive construido desde cero con HTML5, CSS3 y desplegado con GitHub Pages.</p>
+                    <a href="https://github.com/johnalex26/mi-primera-web" target="_blank" class="enlace">Ver código →</a>
+                </article>
+
+                <article class="tarjeta-proyecto">
+                    <h3>Próximo proyecto (JavaScript)</h3>
+                    <p>Aplicación interactiva en desarrollo para practicar lógica de programación y manejo del DOM.</p>
+                    <span class="etiqueta">En construcción</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- Sección de Habilidades -->
+        <section id="habilidades" class="seccion contenedor">
+            <h2>Tecnologías y Herramientas</h2>
+            <div class="lista-habilidades">
+                <span class="skill">HTML5</span>
+                <span class="skill">CSS3</span>
+                <span class="skill">Git</span>
+                <span class="skill">GitHub</span>
+                <span class="skill">Visual Studio Code</span>
+                <span class="skill">Inteligencia Artificial</span>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contacto" class="footer">
+        <p>© 2026 John Alex — Construido con HTML y CSS desde cero.</p>
+    </footer>
+
 </body>
 </html>
