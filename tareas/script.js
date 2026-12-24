@@ -24,7 +24,7 @@ function agregarTarea() {
 
     // Creamos el botón de eliminar
     const btnEliminar = document.createElement('button');
-    btnEliminar.textContent = 'X';
+    btnEliminar.textContent = 'Borrar';
     btnEliminar.className = 'btn-eliminar';
     btnEliminar.addEventListener('click', function () {
         li.remove();
